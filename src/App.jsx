@@ -282,7 +282,7 @@ export default function App() {
             <motion.img
               animate={{ y: [0, -8, 0] }}
               transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
-              src="/profile.png"
+              src={`${import.meta.env.BASE_URL}profile.png`}
               alt="Ganeshkumar Moorthy"
               className="h-full w-auto object-contain select-none pointer-events-none drop-shadow-[0_0_50px_rgba(99,102,241,0.3)] filter contrast-[1.05] brightness-[1.02]"
             />
@@ -301,7 +301,7 @@ export default function App() {
           >
             <div className="absolute inset-0 rounded-full bg-indigo-600/20 blur-2xl scale-125 pointer-events-none"></div>
             <img
-              src="/profile.png"
+              src={`${import.meta.env.BASE_URL}profile.png`}
               alt="Ganeshkumar Moorthy"
               className="w-full h-auto object-contain drop-shadow-[0_0_30px_rgba(99,102,241,0.4)] filter contrast-[1.05] brightness-[1.02] relative z-10"
             />
